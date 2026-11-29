@@ -1,0 +1,301 @@
+"household_id","region","property_type","floor_area","occupants","heating","smart_meter","epc_rating","home_age","income","monthly_bill","kwh_summer","kwh_winter"
+"H001","Midlands","Semi-detached",125,1,"Gas","Yes","C",23,47.5,121.5,288,481
+"H002","North England","Detached",156,1,"Gas","Yes","C",5,20.1,131.86,298,417
+"H003","South England","Detached",132,2,"Gas","No","C",39,55.3,128.18,402,654
+"H004","Scotland","Flat",91,4,"Electric","Yes","D",43,19.7,159.95,398,558
+"H005","Midlands","Detached",154,3,"Gas","Yes","B",65,51.2,159.53,432,626
+"H006","South England","Detached",143,6,"Gas","No","D",64,90.2,163.81,459,640
+"H007","Scotland","Semi-detached",90,2,"Gas","Yes","C",12,62.7,107.36,248,313
+"H008","North England","Flat",63,1,"Electric","Yes","D",23,27,99.38,218,367
+"H009","Scotland","Terraced",85,4,"Gas","No","C",28,25.1,140.89,346,436
+"H010","South England","Terraced",93,3,"Gas","Yes","C",32,33.1,111.06,365,502
+"H011","South England","Flat",58,3,"Gas","No","D",22,23.6,110.5,245,337
+"H012","Scotland","Detached",163,1,"Gas","No","D",66,34.5,165.25,417,525
+"H013","South England","Flat",53,2,"Electric","No","C",43,44,106.23,247,406
+"H014","North England","Terraced",75,3,"Gas","Yes","D",50,52.1,121.79,385,483
+"H015","Scotland","Flat",52,1,"Gas","No","D",38,18.5,93.19,264,255
+"H016","South England","Flat",42,3,"Electric","Yes","D",221,81,91.46,299,505
+"H017","Midlands","Semi-detached",98,4,"Electric","No","C",25,33.1,147.39,360,535
+"H018","Scotland","Detached",127,3,"Heat pump","Yes","C",48,21.8,98.8,375,531
+"H019","Scotland","Semi-detached",131,2,"Gas","No","D",47,56.4,151.52,366,423
+"H020","North England","Terraced",108,3,"Gas","No","F",23,38.7,144.37,380,587
+"H021","North England","Terraced",84,4,"Gas","No","C",54,45.4,135.96,351,456
+"H022","Scotland","Semi-detached",115,3,"Gas","Yes","D",15,31,134.93,360,474
+"H023","Midlands","Detached",172,2,"Gas","No","D",53,30.7,154.83,349,481
+"H024","North England","Terraced",91,3,"Gas","Yes","D",69,30.1,134,334,495
+"H025","South England","Terraced",95,2,"Gas","Yes","D",22,41.2,97.08,309,448
+"H026","Scotland","Terraced",79,3,"Gas","Yes","E",160,28.3,123.07,300,436
+"H027","South England","Flat",60,3,"Electric","No","D",106,80.6,134.89,292,393
+"H028","South England","Terraced",91,3,"Heat pump","Yes","D",69,32.5,105.59,308,432
+"H029","North England","Detached",133,1,"Gas","Yes","D",41,15.8,121.37,367,501
+"H030","North England","Detached",158,1,"Electric","Yes","D",119,47.5,163.01,402,589
+"H031","Midlands","Flat",50,2,"Gas","Yes","D",167,20.2,78.57,227,276
+"H032","Midlands","Semi-detached",133,4,"Gas","Yes","B",239,21.2,146.74,390,505
+"H033","Scotland","Detached",158,3,"Gas","No","E",65,74.6,184.83,447,604
+"H034","Midlands","Terraced",88,3,"Gas","No","D",42,53.6,112.64,295,412
+"H035","Scotland","Flat",67,4,"Gas","Yes","C",72,16.5,158.68,356,481
+"H036","Midlands","Semi-detached",87,3,"Heat pump","Yes","F",63,37.8,86.78,313,436
+"H037","Scotland","Terraced",80,1,"Gas","No","D",47,97.9,103.81,304,414
+"H038","Scotland","Detached",143,1,"Gas","Yes","D",7,61,154.22,332,397
+"H039","Midlands","Terraced",82,2,"Heat pump","Yes","C",28,33.5,92.61,286,395
+"H040","Scotland","Terraced",89,3,"Gas","Yes","E",163,51.7,138.46,325,472
+"H041","Midlands","Terraced",68,3,"Gas","Yes","F",9,46.1,108.47,331,399
+"H042","Midlands","Terraced",83,5,"Gas","No","C",10,89.4,150.24,384,515
+"H043","North England","Terraced",98,3,"Heat pump","Yes","D",63,29.8,106.24,356,435
+"H044","Scotland","Terraced",96,3,"Gas","Yes","D",77,83.2,104.75,347,526
+"H045","South England","Detached",143,2,"Gas","Yes","D",51,35.1,142.96,355,474
+"H046","North England","Terraced",70,1,"Gas","No","D",117,52.9,81.43,283,436
+"H047","North England","Terraced",62,3,"Heat pump","No","C",82,66.7,97.5,293,419
+"H048","North England","Detached",143,4,"Gas","Yes","C",82,47.7,177.87,440,612
+"H049","Midlands","Flat",72,2,"Electric","No","D",38,28.8,144.09,284,378
+"H050","Scotland","Terraced",69,2,"Gas","No","D",146,52.6,90.57,267,361
+"H051","Midlands","Terraced",69,2,"Gas","No","D",65,125.8,91.77,247,353
+"H052","North England","Detached",148,2,"Gas","Yes","E",79,28.4,174.04,389,449
+"H053","South England","Terraced",104,1,"Gas","Yes","D",26,62.8,117.44,273,410
+"H054","North England","Detached",166,2,"Heat pump","Yes","F",57,45.7,143.56,398,601
+"H055","South England","Semi-detached",108,5,"Gas","No","C",69,63.2,154.96,442,600
+"H056","Midlands","Detached",151,5,"Gas","Yes","C",129,63.2,146.8,455,663
+"H057","Midlands","Semi-detached",94,4,"Heat pump","Yes","C",94,68.4,103.12,333,508
+"H058","South England","Flat",71,1,"Gas","No","E",145,47,86.07,248,371
+"H059","Midlands","Detached",136,4,"Gas","Yes","E",97,45.6,172.02,415,535
+"H060","Scotland","Terraced",91,1,"Gas","No","D",105,50.4,122.08,323,426
+"H061","North England","Semi-detached",83,3,"Electric","Yes","F",107,39.3,135.13,385,496
+"H062","North England","Flat",68,3,"Gas","No","C",118,67.8,125.94,299,413
+"H063","Scotland","Terraced",78,5,"Gas","No","D",75,58.2,153.01,394,513
+"H064","Midlands","Semi-detached",123,2,"Gas","No","C",68,52.2,154.13,359,510
+"H065","Scotland","Detached",151,1,"Gas","Yes","C",26,40,125.93,299,398
+"H066","South England","Flat",86,3,"Electric","Yes","D",80,21.2,136.33,352,521
+"H067","North England","Semi-detached",122,3,"Gas","No","F",163,120.2,152.03,365,438
+"H068","Midlands","Flat",43,3,"Electric","No","C",56,25,119.85,292,376
+"H069","Scotland","Terraced",89,1,"Electric","No","D",183,35,120.86,287,438
+"H070","Scotland","Semi-detached",122,3,"Electric","No","D",36,147.3,166.37,384,605
+"H071","Scotland","Detached",181,1,"Gas","Yes","C",63,87.4,166,395,518
+"H072","Midlands","Flat",62,3,"Gas","No","B",104,48.9,98.3,315,410
+"H073","North England","Detached",136,3,"Heat pump","Yes","C",17,59.2,114.86,397,509
+"H074","North England","Flat",66,1,"Electric","Yes","C",65,66.3,94.13,254,351
+"H075","North England","Detached",134,5,"Heat pump","Yes","D",99,91.4,139.39,485,622
+"H076","South England","Semi-detached",101,1,"Heat pump","Yes","C",10,81.5,82.46,273,350
+"H077","North England","Semi-detached",108,2,"Electric","Yes","C",91,24.6,140.3,340,541
+"H078","South England","Terraced",78,1,"Heat pump","Yes","C",7,67.8,64.93,271,369
+"H079","South England","Semi-detached",106,3,"Gas","Yes","D",31,71.4,121.63,372,528
+"H080","Scotland","Terraced",77,3,"Gas","Yes","C",97,74.6,126.98,330,487
+"H081","Midlands","Terraced",93,3,"Gas","Yes","D",24,44,111.74,320,423
+"H082","Scotland","Flat",58,3,"Electric","No","C",107,40.2,134.2,291,442
+"H083","Scotland","Terraced",92,3,"Gas","Yes","D",77,13.8,138.31,307,414
+"H084","Scotland","Flat",79,3,"Gas","Yes","D",11,48.1,123.95,313,398
+"H085","South England","Detached",141,2,"Gas","Yes","D",14,32.1,133.46,340,405
+"H086","Midlands","Terraced",84,2,"Gas","Yes","B",133,49.1,114.06,252,291
+"H087","Scotland","Terraced",69,5,"Gas","Yes","D",57,24,142.25,317,374
+"H088","Scotland","Flat",97,3,"Electric","No","C",66,53.5,165.66,334,545
+"H089","South England","Semi-detached",95,4,"Heat pump","No","E",59,19.3,113.39,402,455
+"H090","Scotland","Terraced",91,1,"Gas","No","C",27,26.3,103.27,317,463
+"H091","Scotland","Terraced",80,4,"Heat pump","No","D",21,17.3,121.47,369,501
+"H092","North England","Semi-detached",95,2,"Gas","No","C",44,75.8,147.09,309,402
+"H093","South England","Flat",78,3,"Electric","No","B",67,69.6,128.36,326,508
+"H094","Scotland","Terraced",88,2,"Gas","No","D",39,149.7,151.04,278,327
+"H095","South England","Detached",146,1,"Gas","Yes","E",39,57.3,115.42,356,460
+"H096","Midlands","Terraced",93,1,"Gas","Yes","B",65,35,109.34,267,392
+"H097","North England","Flat",37,3,"Gas","No","D",48,39.3,86.63,286,368
+"H098","Scotland","Terraced",91,2,"Electric","No","D",45,49.1,148.54,365,517
+"H099","Scotland","Semi-detached",88,2,"Gas","Yes","E",69,65.5,100.03,334,423
+"H100","Midlands","Flat",88,2,"Electric","Yes","D",17,17.6,101.99,279,345
+"H101","North England","Terraced",109,3,"Electric","No","C",49,47.2,160.81,319,461
+"H102","Scotland","Terraced",75,3,"Gas","No","E",56,48.8,116.77,318,459
+"H103","North England","Terraced",92,3,"Gas","Yes","D",133,15.4,131.89,312,421
+"H104","South England","Terraced",99,4,"Gas","No","D",100,44.8,141.39,307,336
+"H105","Midlands","Terraced",104,6,"Gas","Yes","D",36,66,132.01,382,483
+"H106","North England","Flat",57,3,"Gas","No","C",59,37.2,113.94,323,376
+"H107","North England","Semi-detached",103,1,"Gas","Yes","D",191,82.1,94.03,323,406
+"H108","North England","Terraced",63,3,"Electric","Yes","D",185,67.9,138.89,322,483
+"H109","South England","Detached",149,2,"Gas","Yes","C",29,24.2,141.37,376,482
+"H110","North England","Semi-detached",84,2,"Electric","Yes","C",62,110.9,130.55,295,489
+"H111","Scotland","Detached",156,3,"Electric","Yes","E",93,26,186.93,350,552
+"H112","Scotland","Semi-detached",120,1,"Gas","No","C",7,25.7,158.27,343,388
+"H113","South England","Terraced",83,2,"Gas","Yes","F",150,31.8,111.27,402,569
+"H114","Scotland","Detached",136,3,"Gas","Yes","C",42,39.4,169.77,399,532
+"H115","Midlands","Flat",55,3,"Electric","No","C",34,43.6,130.53,307,439
+"H116","North England","Terraced",118,2,"Heat pump","Yes","E",46,31.5,104.03,350,394
+"H117","Midlands","Detached",140,2,"Gas","Yes","B",107,25.2,136.49,407,580
+"H118","Scotland","Flat",71,2,"Gas","No","C",91,70.2,103.31,238,324
+"H119","North England","Flat",59,2,"Gas","No","D",119,106.7,109.51,260,352
+"H120","Scotland","Flat",66,4,"Gas","Yes","D",150,41.5,126.48,339,456
+"H121","North England","Flat",59,1,"Electric","Yes","E",69,43.7,93.19,259,332
+"H122","South England","Terraced",78,4,"Electric","No","E",11,59.5,137.44,369,516
+"H123","South England","Terraced",82,2,"Gas","Yes","F",38,30.1,101.93,334,461
+"H124","Scotland","Flat",68,4,"Electric","Yes","B",85,67,125.98,373,512
+"H125","Midlands","Flat",30,3,"Heat pump","No","C",25,31.6,72.79,292,447
+"H126","South England","Flat",72,2,"Gas","Yes","E",73,21.7,91.21,280,408
+"H127","North England","Flat",58,3,"Electric","No","D",76,61.1,125.45,309,491
+"H128","Midlands","Detached",157,2,"Electric","Yes","D",119,79.8,189.7,352,561
+"H129","North England","Flat",62,4,"Gas","Yes","D",25,66,119.32,326,496
+"H130","Midlands","Semi-detached",117,4,"Gas","No","C",151,82.9,142.39,437,620
+"H131","North England","Flat",52,3,"Heat pump","Yes","D",47,43.9,64.48,294,452
+"H132","North England","Semi-detached",105,3,"Gas","No","D",14,38.4,127.56,362,487
+"H133","North England","Detached",145,2,"Gas","No","D",65,74.3,162.12,389,493
+"H134","South England","Terraced",77,3,"Gas","No","E",59,34.9,114.86,364,490
+"H135","Midlands","Semi-detached",90,5,"Gas","No","E",186,58.5,163.39,352,470
+"H136","Midlands","Flat",62,2,"Heat pump","Yes","C",25,55.9,62.86,269,356
+"H137","South England","Terraced",75,3,"Gas","Yes","F",65,62.7,95.58,366,464
+"H138","North England","Terraced",70,3,"Gas","No","C",41,160.1,119.64,315,393
+"H139","North England","Flat",32,6,"Electric","Yes","D",19,29.2,100.81,304,361
+"H140","North England","Detached",143,3,"Gas","Yes","C",20,19,172.26,409,560
+"H141","Scotland","Semi-detached",107,2,"Gas","No","D",154,33.1,162.3,357,395
+"H142","Midlands","Terraced",79,4,"Gas","Yes","D",88,35.2,118.47,328,419
+"H143","South England","Flat",74,3,"Heat pump","Yes","D",32,50.6,72.01,293,336
+"H144","Midlands","Semi-detached",89,3,"Gas","No","C",58,85,102.24,283,357
+"H145","North England","Flat",63,3,"Electric","Yes","D",45,65.1,142.53,334,493
+"H146","North England","Terraced",80,2,"Gas","Yes","D",90,45.6,95.06,323,463
+"H147","Scotland","Semi-detached",110,3,"Heat pump","Yes","C",52,54.8,143.75,376,536
+"H148","Midlands","Flat",54,3,"Gas","No","D",24,26.5,87.45,284,404
+"H149","North England","Terraced",72,1,"Gas","No","D",112,55.6,92.67,253,270
+"H150","Scotland","Detached",151,3,"Electric","Yes","D",101,24.4,186.65,451,616
+"H151","Midlands","Semi-detached",96,2,"Gas","Yes","E",50,75.4,96.26,379,422
+"H152","Scotland","Terraced",83,2,"Gas","Yes","D",21,38.9,101.46,303,411
+"H153","North England","Detached",143,3,"Heat pump","Yes","C",53,27.5,135.93,404,614
+"H154","Midlands","Semi-detached",114,4,"Gas","Yes","B",131,47.2,141.41,418,549
+"H155","Midlands","Flat",59,1,"Gas","No","D",64,36.1,100.17,260,327
+"H156","Scotland","Terraced",76,1,"Heat pump","No","C",34,57.8,88.81,249,356
+"H157","Midlands","Semi-detached",100,3,"Gas","Yes","B",55,35.3,118.74,304,348
+"H158","Scotland","Terraced",55,2,"Gas","No","B",37,65.6,124.78,273,390
+"H159","North England","Flat",84,1,"Electric","Yes","E",83,88.3,111.8,278,402
+"H160","Scotland","Detached",151,1,"Gas","No","C",17,69.2,164.55,336,397
+"H161","Midlands","Terraced",100,4,"Gas","Yes","E",84,53.9,122.84,329,405
+"H162","Midlands","Semi-detached",144,2,"Gas","Yes","D",94,56.8,123.39,391,513
+"H163","Scotland","Flat",45,2,"Electric","Yes","C",32,34.4,95.19,283,494
+"H164","Scotland","Flat",44,2,"Electric","Yes","D",44,40.8,89.58,243,349
+"H165","Midlands","Flat",54,1,"Heat pump","Yes","C",62,35.7,50.78,243,303
+"H166","North England","Flat",72,2,"Gas","No","E",122,91.2,93.85,286,394
+"H167","North England","Terraced",94,3,"Gas","Yes","D",34,34.3,124.36,323,473
+"H168","Scotland","Flat",62,5,"Electric","Yes","B",15,64,161.61,324,441
+"H169","South England","Flat",72,1,"Electric","No","D",58,59.6,93.82,233,325
+"H170","Scotland","Semi-detached",114,1,"Electric","Yes","C",44,32.6,156.73,327,471
+"H171","South England","Terraced",92,3,"Gas","Yes","E",58,36.1,109.37,381,491
+"H172","Scotland","Semi-detached",113,2,"Gas","Yes","E",65,153.7,136.41,361,519
+"H173","Scotland","Flat",63,3,"Gas","Yes","D",64,75.4,125.08,318,434
+"H174","Midlands","Flat",63,2,"Gas","No","E",84,114.2,99.55,318,423
+"H175","Midlands","Detached",173,3,"Gas","No","F",85,43.3,173.32,440,585
+"H176","Midlands","Flat",43,2,"Gas","Yes","D",27,51.5,82.65,241,346
+"H177","South England","Terraced",72,3,"Gas","Yes","D",85,34.8,98.03,264,310
+"H178","Midlands","Flat",74,5,"Gas","No","D",43,62.3,133.58,404,589
+"H179","North England","Semi-detached",97,3,"Gas","Yes","D",56,46,104.35,342,439
+"H180","South England","Terraced",90,4,"Gas","No","D",48,48.2,112.07,325,448
+"H181","North England","Semi-detached",125,2,"Electric","No","C",41,23.9,160.02,258,373
+"H182","South England","Flat",78,5,"Electric","Yes","B",53,71.5,148.07,375,495
+"H183","South England","Semi-detached",119,3,"Gas","Yes","F",26,31.2,136.73,383,523
+"H184","North England","Flat",67,1,"Gas","Yes","D",93,72.8,95.69,294,383
+"H185","South England","Flat",71,4,"Electric","Yes","F",97,65.1,140.99,370,500
+"H186","South England","Semi-detached",135,3,"Electric","No","C",39,20.6,161.07,411,550
+"H187","Midlands","Flat",64,3,"Electric","No","D",109,52.8,116.14,325,423
+"H188","Midlands","Semi-detached",94,1,"Gas","No","E",52,33.7,100.63,269,363
+"H189","North England","Detached",125,1,"Gas","No","C",70,52.9,123.94,251,324
+"H190","North England","Detached",112,2,"Gas","No","F",22,41.3,120.1,329,408
+"H191","Midlands","Semi-detached",83,4,"Gas","No","C",91,73.6,122.72,337,418
+"H192","North England","Flat",56,1,"Heat pump","Yes","F",16,32,69.4,279,394
+"H193","North England","Detached",145,3,"Gas","No","F",36,47.4,186.6,354,494
+"H194","North England","Terraced",95,3,"Gas","Yes","D",174,31,116.56,356,491
+"H195","Midlands","Terraced",96,4,"Gas","No","D",11,52.6,124.27,339,489
+"H196","South England","Flat",71,1,"Heat pump","Yes","B",51,69.3,61.49,257,363
+"H197","North England","Flat",43,1,"Electric","Yes","C",49,37.4,74.22,268,431
+"H198","Scotland","Detached",167,2,"Heat pump","Yes","D",34,58.6,153.02,422,574
+"H199","Scotland","Terraced",96,2,"Gas","No","D",42,24.7,133.44,319,437
+"H200","North England","Detached",152,2,"Heat pump","Yes","B",63,49.7,152.7,362,479
+"H201","North England","Flat",67,3,"Electric","Yes","C",155,28.7,139.85,266,414
+"H202","North England","Terraced",64,2,"Gas","No","D",63,58.6,103.59,253,342
+"H203","South England","Semi-detached",96,6,"Gas","Yes","E",26,47.1,156.53,400,551
+"H204","South England","Terraced",81,2,"Gas","No","B",58,38.2,102,336,402
+"H205","Midlands","Flat",60,3,"Gas","No","C",37,33.5,105.31,339,402
+"H206","South England","Flat",74,1,"Gas","No","D",26,26.3,85.57,288,397
+"H207","Midlands","Flat",53,2,"Heat pump","Yes","C",174,30.9,81.49,286,381
+"H208","South England","Semi-detached",102,3,"Electric","Yes","D",32,29,157.31,389,592
+"H209","Scotland","Semi-detached",120,3,"Electric","Yes","D",18,66.1,184.18,363,571
+"H210","North England","Terraced",95,1,"Gas","No","C",107,40.3,106.83,269,468
+"H211","Midlands","Terraced",83,3,"Gas","Yes","E",32,92,109.63,292,391
+"H212","Midlands","Terraced",88,3,"Electric","No","D",25,43.5,124.98,301,458
+"H213","North England","Semi-detached",108,3,"Gas","Yes","D",75,37.5,146.13,387,470
+"H214","South England","Flat",61,3,"Gas","No","D",79,65,83.65,323,403
+"H215","North England","Flat",30,6,"Heat pump","Yes","E",53,69.2,96.04,369,508
+"H216","Scotland","Terraced",128,3,"Gas","No","D",123,49,171.97,389,508
+"H217","Midlands","Terraced",113,2,"Gas","Yes","C",19,46.7,121.91,349,424
+"H218","South England","Detached",160,3,"Gas","Yes","D",194,83.1,153.38,404,561
+"H219","North England","Flat",51,1,"Gas","No","D",15,26.2,98.14,199,202
+"H220","South England","Semi-detached",105,3,"Gas","Yes","C",15,30.9,131.03,386,453
+"H221","North England","Terraced",95,4,"Gas","Yes","D",45,56.4,100.88,387,518
+"H222","North England","Semi-detached",85,3,"Gas","Yes","D",147,129.1,145.28,308,487
+"H223","Midlands","Terraced",72,4,"Gas","Yes","D",154,49,114.58,333,431
+"H224","Midlands","Semi-detached",95,2,"Heat pump","No","D",35,35,109.65,292,535
+"H225","Scotland","Terraced",70,4,"Electric","Yes","D",107,29.9,143.01,383,613
+"H226","Scotland","Terraced",100,2,"Gas","No","E",68,31,138.28,303,391
+"H227","North England","Semi-detached",107,2,"Electric","No","E",86,55.3,158.63,364,614
+"H228","Midlands","Terraced",75,3,"Gas","No","C",8,44.1,113.22,349,422
+"H229","North England","Detached",163,3,"Gas","Yes","E",122,54,161.7,361,451
+"H230","North England","Terraced",113,4,"Gas","Yes","D",89,55.2,160.67,459,659
+"H231","Midlands","Detached",172,2,"Heat pump","Yes","B",43,47.4,143.05,368,552
+"H232","Scotland","Terraced",112,3,"Gas","No","D",54,51.9,152.99,371,508
+"H233","South England","Flat",71,4,"Electric","Yes","D",119,18.7,120.6,337,537
+"H234","South England","Flat",66,1,"Electric","Yes","D",21,36,123.58,257,332
+"H235","North England","Detached",179,4,"Gas","Yes","F",45,59.6,200.8,468,702
+"H236","South England","Terraced",99,3,"Heat pump","No","D",92,40.5,115.07,318,342
+"H237","North England","Flat",54,2,"Gas","Yes","C",24,86.5,95.38,314,353
+"H238","South England","Semi-detached",120,3,"Electric","Yes","D",28,52.3,139.08,381,579
+"H239","South England","Detached",178,2,"Electric","Yes","D",50,41.7,171.45,400,552
+"H240","Scotland","Flat",69,2,"Gas","Yes","C",95,93.6,81.68,326,486
+"H241","Scotland","Terraced",64,4,"Gas","No","C",34,87.7,124.83,339,414
+"H242","South England","Terraced",57,2,"Heat pump","No","D",15,50.7,67.98,339,424
+"H243","Midlands","Terraced",82,3,"Gas","Yes","E",139,77.2,114.24,279,417
+"H244","North England","Semi-detached",112,3,"Gas","No","B",24,63.3,142.28,386,472
+"H245","Midlands","Semi-detached",81,4,"Gas","No","D",31,21.7,127.44,321,469
+"H246","South England","Detached",126,4,"Electric","No","B",164,31.3,190.65,376,525
+"H247","Scotland","Flat",66,4,"Gas","Yes","C",153,50.7,119.38,290,429
+"H248","Midlands","Detached",163,3,"Gas","Yes","C",145,72,156.09,408,548
+"H249","South England","Detached",160,3,"Gas","No","E",34,19.4,166.61,432,582
+"H250","Midlands","Detached",155,3,"Electric","No","C",39,24.2,186.3,438,635
+"H251","North England","Semi-detached",101,1,"Gas","No","B",32,87.5,124.51,257,331
+"H252","North England","Detached",102,2,"Gas","Yes","E",53,46.5,110.34,318,418
+"H253","North England","Terraced",102,4,"Heat pump","No","F",47,40.3,112.36,397,551
+"H254","Midlands","Semi-detached",88,4,"Gas","No","D",30,33.9,121.77,355,499
+"H255","Scotland","Semi-detached",88,4,"Heat pump","No","C",76,33.2,142.76,351,451
+"H256","Midlands","Flat",58,3,"Gas","No","C",18,83.8,117.92,268,443
+"H257","South England","Detached",157,2,"Gas","No","C",30,76.5,158.66,345,461
+"H258","South England","Semi-detached",97,2,"Gas","Yes","D",44,52.9,117.63,319,388
+"H259","Midlands","Terraced",91,1,"Gas","Yes","C",27,77.2,80.22,311,422
+"H260","Midlands","Flat",47,3,"Electric","Yes","E",36,52.5,124.37,327,487
+"H261","Midlands","Terraced",91,5,"Gas","Yes","D",53,62,132.18,412,486
+"H262","Midlands","Semi-detached",123,5,"Gas","No","F",65,76.4,191.72,438,551
+"H263","North England","Flat",48,5,"Gas","No","C",218,71.4,131.63,349,504
+"H264","North England","Terraced",68,4,"Electric","No","C",105,33.4,135.3,368,568
+"H265","North England","Detached",168,2,"Electric","No","E",26,44.1,213.81,360,536
+"H266","Midlands","Terraced",85,2,"Gas","No","D",52,53,104.61,313,395
+"H267","Scotland","Terraced",80,2,"Gas","Yes","C",26,50.6,143.66,345,427
+"H268","South England","Terraced",55,3,"Electric","Yes","E",36,139.1,108.81,274,358
+"H269","Midlands","Semi-detached",125,3,"Gas","No","B",44,93.9,143.1,438,600
+"H270","South England","Terraced",79,3,"Gas","No","E",15,68,108.2,330,399
+"H271","Midlands","Detached",141,2,"Electric","No","C",79,61,177.8,393,538
+"H272","South England","Terraced",83,2,"Gas","Yes","C",49,123.3,86.06,262,355
+"H273","Midlands","Flat",74,4,"Electric","No","C",111,41.2,126.48,341,564
+"H274","Midlands","Detached",171,4,"Heat pump","Yes","C",25,86.9,141.76,442,639
+"H275","South England","Terraced",102,3,"Electric","Yes","B",9,56.4,128.42,381,538
+"H276","Midlands","Semi-detached",129,3,"Gas","Yes","D",50,107.4,117.2,412,579
+"H277","Midlands","Terraced",99,3,"Gas","No","B",30,62.8,116.1,338,489
+"H278","South England","Detached",151,3,"Gas","No","D",68,60.7,137.71,401,607
+"H279","Scotland","Terraced",106,4,"Gas","Yes","C",23,61.7,148.79,370,499
+"H280","Midlands","Detached",168,2,"Gas","No","C",40,46,165.91,378,493
+"H281","North England","Flat",35,2,"Electric","Yes","E",35,77.7,100.95,271,464
+"H282","Midlands","Flat",94,3,"Heat pump","Yes","D",36,44.3,113.58,350,482
+"H283","North England","Semi-detached",110,5,"Gas","No","C",132,19.6,155.47,339,482
+"H284","South England","Terraced",118,4,"Gas","No","E",65,69.4,125.06,452,587
+"H285","Scotland","Semi-detached",93,1,"Gas","No","F",37,41.1,125.14,284,444
+"H286","North England","Terraced",95,3,"Gas","No","C",37,45.1,128.21,393,566
+"H287","South England","Semi-detached",100,1,"Gas","No","B",95,24.3,88.62,275,298
+"H288","South England","Semi-detached",98,4,"Gas","Yes","E",76,43,121.1,374,528
+"H289","North England","Semi-detached",60,2,"Gas","No","E",52,53.1,88,259,389
+"H290","Scotland","Detached",156,2,"Electric","Yes","D",43,80.5,185.48,410,610
+"H291","North England","Semi-detached",85,2,"Gas","No","E",74,57.4,131.29,344,512
+"H292","North England","Semi-detached",114,3,"Gas","Yes","D",49,44.5,127.99,378,515
+"H293","North England","Detached",128,6,"Gas","Yes","E",163,54.5,190.71,481,690
+"H294","North England","Terraced",69,2,"Electric","No","D",33,54.7,123.06,259,371
+"H295","South England","Flat",54,4,"Electric","Yes","D",26,39.7,114.1,298,425
+"H296","Scotland","Terraced",84,2,"Gas","Yes","C",27,96.2,75.15,278,410
+"H297","North England","Semi-detached",103,1,"Gas","No","D",235,22.3,131.67,297,385
+"H298","Midlands","Flat",73,1,"Heat pump","Yes","D",85,62.9,66.14,292,390
+"H299","Midlands","Semi-detached",98,2,"Gas","Yes","D",191,39.8,89.14,331,365
+"H300","Scotland","Terraced",88,4,"Gas","No","D",35,58,145.86,362,453
