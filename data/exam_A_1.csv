@@ -1,0 +1,481 @@
+"ID","Age","Region_UK","Gender","Exercise_hours","BMI","Diet_quality","Smoker","Sleep_hours","Blood_pressure"
+"P0001",24,"Northern Ireland","Male",2.6,23.2,"Average","No",7.1,133
+"P0002",20,"England","Male",5.7,26.9,"Poor","No",7.7,139
+"P0003",79,"England","Female",3.9,24.5,"Good","No",8,147
+"P0004",18,"Scotland","Female",3.5,24.3,"Poor","No",6.9,132
+"P0005",41,"England","Female",3.7,28,"Poor","No",7.6,129
+"P0006",67,"Scotland","Male",4.7,25.4,"Good","No",8.2,141
+"P0007",77,"Wales","Male",4.3,30.1,"Average","Yes",6.2,182
+"P0008",26,"Scotland","Female",9.5,27.6,"Good","No",7.7,124
+"P0009",57,"Wales","Female",3.5,30,"Average","No",8.8,152
+"P0010",51,"England","Female",8.6,27.2,"Good","No",8.3,131
+"P0011",57,"England","Male",1.3,34,"Poor","No",4.5,163
+"P0012",74,"Scotland","Male",4.4,23.3,"Good","No",7.9,154
+"P0013",62,"England","Female",0,32.9,"Average","No",7.4,150
+"P0014",73,"England","Female",7.3,24.7,"Good","No",9,151
+"P0015",28,"Northern Ireland","Female",5.2,26.7,"Average","No",7.3,122
+"P0016",50,"England","Female",5.6,28.1,"Poor","No",6.1,140
+"P0017",21,"England","Male",4.2,24.1,"Poor","Yes",7.2,140
+"P0018",43,"England","Female",7.1,25.8,"Average","No",5,144
+"P0019",64,"England","Female",0.8,29.8,"Average","No",6.5,149
+"P0020",35,"Wales","Female",6.3,26.6,"Average","No",6.5,145
+"P0021",67,"England","Female",2,34.1,"Average","No",6.3,133
+"P0022",70,"Scotland","Female",3.9,28,"Average","No",5.3,159
+"P0023",35,"Wales","Male",1.7,30.1,"Poor","Yes",5.8,152
+"P0024",38,"Wales","Male",6.3,29.1,"Average","No",6.4,139
+"P0025",74,"Northern Ireland","Male",5,25.6,"Good","No",6.7,151
+"P0026",79,"Northern Ireland","Female",5,27.3,"Average","No",7.7,148
+"P0027",42,"England","Male",5.8,28.1,"Average","No",5.3,127
+"P0028",65,"England","Male",4.9,24.9,"Good","No",7.6,142
+"P0029",51,"England","Male",3.2,29.9,"Poor","Yes",7,143
+"P0030",64,"Wales","Female",0.9,28.7,"Average","No",6.5,148
+"P0031",56,"Scotland","Male",2.2,29.6,"Average","No",7.5,151
+"P0032",66,"Wales","Male",5.9,26,"Good","No",7.2,145
+"P0033",45,"England","Male",5.9,28.1,"Poor","Yes",6.6,132
+"P0034",28,"England","Male",5.6,27.4,"Average","No",7.7,138
+"P0035",33,"England","Female",1.1,30.6,"Poor","No",7.4,140
+"P0036",43,"England","Male",5.6,31.6,"Poor","No",6.1,164
+"P0037",29,"Scotland","Male",5.4,27.9,"Average","No",7.4,128
+"P0038",29,"Northern Ireland","Male",6.7,27.6,"Average","No",5.4,139
+"P0039",22,"England","Female",8.5,21.6,"Good","No",6.9,121
+"P0040",35,"England","Male",6.6,26.2,"Poor","Yes",5.3,149
+"P0041",62,"England","Female",4.5,33.1,"Poor","No",7.3,165
+"P0042",65,"England","Male",6.5,22,"Good","No",7.1,137
+"P0043",71,"Wales","Male",3.6,27.1,"Average","No",6.9,149
+"P0044",27,"England","Female",5.6,25.1,"Average","No",6.5,128
+"P0045",77,"England","Male",8.5,29.6,"Good","No",4.3,149
+"P0046",70,"Scotland","Male",3.2,30.4,"Average","No",6.6,162
+"P0047",71,"Scotland","Female",3.9,25.9,"Average","No",7.9,152
+"P0048",44,"England","Female",4.2,26,"Average","No",6.9,136
+"P0049",76,"Scotland","Female",4.2,30.1,"Good","No",7.9,143
+"P0050",79,"England","Male",4.3,28.2,"Average","No",6.9,171
+"P0051",77,"England","Female",4.9,27.5,"Good","No",6.7,143
+"P0052",69,"England","Female",3.1,24.4,"Poor","Yes",5.5,162
+"P0053",27,"Scotland","Female",3.3,28.9,"Poor","Yes",7.6,146
+"P0054",77,"Scotland","Male",4,25.1,"Good","No",7.6,152
+"P0055",37,"Wales","Male",6.8,22.6,"Average","No",9.4,131
+"P0056",47,"Wales","Male",0,27.7,"Average","No",8.5,148
+"P0057",44,"Scotland","Female",5.6,27.9,"Average","No",8.5,134
+"P0058",64,"Scotland","Male",3.6,26.1,"Average","No",6.6,143
+"P0059",32,"England","Male",4.6,23.9,"Good","Yes",5.5,143
+"P0060",37,"England","Male",4.2,34,"Poor","Yes",5.9,153
+"P0061",21,"England","Male",8.5,23,"Poor","Yes",5,140
+"P0062",79,"England","Female",0.6,33.7,"Average","Yes",7,145
+"P0063",29,"England","Female",0.8,26.4,"Poor","No",6.1,134
+"P0064",35,"England","Male",6,21.7,"Average","No",6.4,133
+"P0065",32,"Wales","Male",8,22.9,"Good","Yes",8.5,134
+"P0066",54,"England","Female",4.7,24.9,"Good","No",6.2,141
+"P0067",77,"England","Male",4.7,26.7,"Good","No",6.2,154
+"P0068",37,"England","Male",5.1,26.7,"Poor","No",7.4,133
+"P0069",44,"Scotland","Female",5.1,24.4,"Average","No",6.1,143
+"P0070",32,"Wales","Male",2.5,31.9,"Poor","No",9.8,152
+"P0071",74,"England","Female",5.3,27.6,"Poor","No",7.8,165
+"P0072",66,"England","Female",3.6,29.5,"Average","No",6.5,145
+"P0073",29,"Northern Ireland","Male",6.7,26.1,"Good","No",6.1,130
+"P0074",39,"England","Female",5,20.5,"Poor","No",8.9,131
+"P0075",58,"Northern Ireland","Female",3,24.4,"Good","No",7.8,140
+"P0076",28,"England","Male",4.5,24.9,"Average","No",5.6,129
+"P0077",30,"Scotland","Female",7.7,26.3,"Good","No",5.3,138
+"P0078",43,"Scotland","Female",3.1,28.3,"Poor","No",7.2,139
+"P0079",34,"Scotland","Female",9.1,24.6,"Average","No",7.1,122
+"P0080",65,"England","Male",2.6,31.5,"Good","No",9.3,168
+"P0081",58,"England","Female",2.9,25.7,"Average","No",8.2,135
+"P0082",51,"Scotland","Female",2.1,21.4,"Average","No",6.8,137
+"P0083",67,"Northern Ireland","Female",4.2,25,"Good","No",5.1,142
+"P0084",20,"Wales","Female",6.3,24.4,"Average","No",8.4,125
+"P0085",52,"Northern Ireland","Male",2.4,26.3,"Average","No",7.3,147
+"P0086",32,"Northern Ireland","Female",8.1,26.2,"Poor","No",8.5,143
+"P0087",63,"Scotland","Male",3.1,34.2,"Average","No",7.9,144
+"P0088",36,"Northern Ireland","Male",6.8,26.3,"Average","No",6.6,146
+"P0089",70,"England","Female",3.1,28.4,"Average","Yes",7.5,158
+"P0090",66,"Scotland","Female",6.1,24.3,"Good","No",5.8,139
+"P0091",25,"Northern Ireland","Female",2.6,26.9,"Poor","No",8.5,127
+"P0092",68,"Scotland","Female",4.4,27.6,"Good","No",7.5,152
+"P0093",64,"Scotland","Male",8.3,28.4,"Good","No",7.9,145
+"P0094",27,"Scotland","Male",4.8,24.2,"Average","Yes",7.3,125
+"P0095",77,"Scotland","Female",4.9,28.7,"Average","No",6.7,152
+"P0096",73,"England","Female",8.3,24.3,"Good","No",7.7,154
+"P0097",53,"England","Male",1.6,24.4,"Average","No",7,143
+"P0098",66,"Northern Ireland","Female",6,29.6,"Poor","Yes",5.5,159
+"P0099",21,"Northern Ireland","Male",6.1,24.6,"Poor","Yes",5.9,136
+"P0100",69,"Scotland","Male",5.3,25.2,"Average","No",7.3,135
+"P0101",34,"England","Male",3.1,29.7,"Poor","Yes",7.4,139
+"P0102",63,"Northern Ireland","Female",2.4,30.3,"Poor","No",8.9,151
+"P0103",24,"England","Male",8,24.9,"Poor","No",6.4,134
+"P0104",41,"England","Female",3.2,34.9,"Poor","No",6.5,149
+"P0105",74,"Scotland","Male",5.5,30.2,"Average","No",7.7,159
+"P0106",26,"England","Female",2.2,26.7,"Poor","No",6.5,134
+"P0107",27,"Scotland","Male",5.5,27.9,"Poor","No",7.6,145
+"P0108",38,"England","Male",8.5,26.8,"Poor","Yes",6,151
+"P0109",61,"England","Female",2.4,32.5,"Poor","No",8.3,164
+"P0110",34,"Wales","Male",2.8,34.6,"Poor","Yes",6.5,147
+"P0111",76,"Wales","Male",3.3,30.2,"Average","No",8.7,158
+"P0112",26,"Scotland","Male",3.3,29.4,"Average","No",7.7,149
+"P0113",22,"England","Male",8,23.3,"Poor","Yes",7.3,133
+"P0114",29,"Northern Ireland","Male",8.7,22.7,"Average","No",5.7,125
+"P0115",50,"Northern Ireland","Male",7.9,19.2,"Good","No",6.7,137
+"P0116",39,"England","Male",5.7,27.9,"Average","No",7,140
+"P0117",61,"Northern Ireland","Female",4.3,24.6,"Average","Yes",6.3,163
+"P0118",19,"Northern Ireland","Female",2.8,26.2,"Poor","No",6.4,128
+"P0119",40,"Wales","Female",2.7,29.7,"Good","Yes",6.7,152
+"P0120",39,"Scotland","Female",2.3,30.1,"Poor","No",6.7,140
+"P0121",74,"England","Female",5.6,23.1,"Good","Yes",8.3,140
+"P0122",66,"Scotland","Female",5.1,26.3,"Good","No",6.4,140
+"P0123",44,"Wales","Male",5.7,27.7,"Average","No",8.6,150
+"P0124",19,"England","Male",0.1,27.3,"Poor","No",7.3,136
+"P0125",42,"Northern Ireland","Male",6.2,25.9,"Average","No",6.8,147
+"P0126",39,"Scotland","Male",4.7,27.1,"Poor","No",7.4,132
+"P0127",52,"England","Female",3.2,27.3,"Average","No",8.4,140
+"P0128",63,"Scotland","Male",4.1,27.1,"Average","No",7,159
+"P0129",80,"England","Female",4.6,31.3,"Good","No",7.4,167
+"P0130",48,"England","Male",3.5,28.2,"Poor","No",7.4,162
+"P0131",37,"Scotland","Female",5.2,30.1,"Average","No",6.7,128
+"P0132",24,"Scotland","Female",8.5,25.9,"Poor","No",7.7,123
+"P0133",75,"England","Female",3.8,25.5,"Average","No",9.1,165
+"P0134",71,"England","Male",4.8,21.7,"Good","No",7.6,134
+"P0135",57,"Wales","Female",3.8,26,"Poor","Yes",7.6,137
+"P0136",28,"Scotland","Female",2.3,27,"Poor","No",8.3,135
+"P0137",28,"Northern Ireland","Female",4.2,24.5,"Average","No",7.7,131
+"P0138",60,"Scotland","Male",4,22.2,"Good","No",6.7,139
+"P0139",56,"Scotland","Female",5.8,27.3,"Good","No",6.5,153
+"P0140",63,"England","Female",5,26.7,"Good","No",8.9,151
+"P0141",59,"England","Male",5.4,24.5,"Good","No",6.2,128
+"P0142",70,"England","Female",4.8,28.4,"Good","No",6,145
+"P0143",28,"Scotland","Male",2.8,33.6,"Poor","No",6.8,155
+"P0144",57,"Northern Ireland","Female",7,21.2,"Average","No",9.1,140
+"P0145",42,"England","Female",3.6,26.7,"Good","Yes",8.9,135
+"P0146",19,"Scotland","Male",2.3,24.4,"Poor","Yes",8.4,136
+"P0147",71,"England","Male",6.6,24.5,"Good","No",6.8,145
+"P0148",58,"Scotland","Female",5.5,19.4,"Average","No",8.8,125
+"P0149",40,"Wales","Female",4.5,29.5,"Average","No",8.6,143
+"P0150",80,"England","Female",1.4,30.7,"Good","No",6.7,164
+"P0151",52,"England","Male",4.2,26.1,"Average","No",7.6,151
+"P0152",20,"Wales","Male",4.5,24.7,"Poor","Yes",9.6,132
+"P0153",56,"Scotland","Male",2.7,24.2,"Good","Yes",5.4,160
+"P0154",30,"England","Male",5.3,20.6,"Average","No",7.8,138
+"P0155",48,"England","Female",4.1,30.8,"Average","No",7.3,147
+"P0156",30,"Wales","Female",3.8,21.3,"Average","No",7.9,129
+"P0157",24,"England","Female",5.3,33.6,"Poor","No",8,138
+"P0158",27,"England","Female",5.6,26.6,"Poor","No",7.8,134
+"P0159",45,"England","Female",0.3,28.2,"Average","No",6.9,136
+"P0160",64,"England","Female",3.9,33.1,"Poor","Yes",8.7,150
+"P0161",23,"Scotland","Male",3.9,29.6,"Poor","Yes",6.4,146
+"P0162",56,"Wales","Female",1,31.8,"Poor","Yes",7.8,173
+"P0163",77,"Northern Ireland","Female",6.5,24,"Good","No",5.9,145
+"P0164",72,"Wales","Male",2.6,27.4,"Average","No",8.4,173
+"P0165",61,"Scotland","Male",7.5,28.3,"Average","No",6.8,148
+"P0166",54,"Wales","Male",6.3,23.3,"Good","No",7.4,137
+"P0167",55,"Scotland","Male",2.2,30.3,"Average","No",7.4,155
+"P0168",33,"Wales","Female",6.8,18.4,"Average","No",8.7,128
+"P0169",62,"Wales","Male",5.1,21.7,"Good","Yes",8.1,146
+"P0170",44,"England","Male",6.3,21.8,"Good","No",7.2,135
+"P0171",23,"England","Male",4.1,29.5,"Poor","Yes",5.8,138
+"P0172",73,"Wales","Female",5.4,28,"Average","No",8.1,143
+"P0173",38,"Scotland","Male",7.1,23,"Average","Yes",6.6,140
+"P0174",31,"Wales","Female",3.4,25.1,"Poor","No",8.3,138
+"P0175",44,"Scotland","Female",7.4,28.7,"Poor","Yes",5.3,150
+"P0176",20,"England","Male",3.3,31,"Poor","No",8.2,147
+"P0177",63,"Northern Ireland","Male",2.7,28.2,"Good","No",8.1,171
+"P0178",60,"Northern Ireland","Male",4.4,26.6,"Good","No",8.8,139
+"P0179",51,"Scotland","Male",7,20.8,"Good","No",8.8,135
+"P0180",24,"Northern Ireland","Male",4.8,25.8,"Poor","No",7.9,144
+"P0181",75,"Scotland","Female",7,25.1,"Good","No",7.1,137
+"P0182",52,"England","Male",4.9,22.9,"Average","No",6.5,144
+"P0183",20,"England","Female",7.7,29.1,"Poor","No",7.2,134
+"P0184",40,"Scotland","Female",2.2,28.1,"Poor","Yes",6.7,138
+"P0185",55,"England","Female",2.9,30.5,"Average","No",5.6,141
+"P0186",62,"England","Female",5.6,30.4,"Poor","Yes",6.6,155
+"P0187",63,"England","Female",2.1,27.9,"Good","No",8.1,147
+"P0188",50,"Northern Ireland","Male",5.5,25.9,"Good","No",7.7,135
+"P0189",19,"England","Female",2,30.2,"Poor","No",8,123
+"P0190",77,"Scotland","Female",1.2,29.9,"Good","No",7.4,138
+"P0191",56,"England","Male",4.2,27.4,"Good","No",4.8,139
+"P0192",38,"Scotland","Male",3.3,24.2,"Average","No",6.5,129
+"P0193",78,"Wales","Male",3.6,27.4,"Good","No",7.7,148
+"P0194",32,"England","Female",6.4,24.2,"Poor","No",9,132
+"P0195",23,"Northern Ireland","Male",5.5,24.4,"Poor","No",7.3,141
+"P0196",67,"England","Male",4.8,24.8,"Good","No",7.1,152
+"P0197",64,"England","Male",2.7,23.8,"Poor","No",8,139
+"P0198",40,"England","Female",5.8,24.1,"Average","No",7.4,139
+"P0199",68,"Scotland","Female",3.7,31,"Good","No",6.7,151
+"P0200",31,"England","Male",4.2,25.6,"Good","No",7.8,137
+"P0201",19,"Scotland","Female",5.2,20.9,"Poor","Yes",6.7,124
+"P0202",50,"Scotland","Female",7.7,24.5,"Good","Yes",7.7,136
+"P0203",60,"Wales","Male",7.7,26.1,"Good","No",8.9,140
+"P0204",26,"Wales","Male",5.3,22.1,"Average","No",7.9,129
+"P0205",59,"Northern Ireland","Female",8.5,29.8,"Poor","No",9.5,156
+"P0206",30,"Wales","Female",6.8,17.6,"Good","No",7.5,121
+"P0207",36,"Northern Ireland","Female",4.7,23.5,"Average","No",6.2,126
+"P0208",30,"Northern Ireland","Male",4.4,27.6,"Poor","Yes",7.1,148
+"P0209",72,"England","Male",6.6,24.4,"Good","No",8.2,160
+"P0210",72,"Wales","Male",6.2,26.7,"Good","Yes",6.4,149
+"P0211",38,"Wales","Male",6.6,16.5,"Good","No",7.6,129
+"P0212",24,"Northern Ireland","Male",6.3,28,"Poor","Yes",9,145
+"P0213",57,"Wales","Female",5.6,28.3,"Good","No",7.7,141
+"P0214",19,"England","Female",3.8,32.1,"Poor","No",7.2,134
+"P0215",75,"Scotland","Female",7.5,30.1,"Poor","Yes",7.8,147
+"P0216",56,"England","Male",4.6,29.6,"Average","Yes",7.6,152
+"P0217",29,"England","Male",4.4,28.8,"Average","No",5.9,142
+"P0218",22,"Northern Ireland","Male",5.4,23.6,"Poor","No",6.5,139
+"P0219",33,"Scotland","Male",6.3,27,"Average","No",7.3,140
+"P0220",33,"England","Female",5.1,22.9,"Good","No",8,130
+"P0221",75,"England","Male",5.1,20.8,"Good","No",7.1,150
+"P0222",51,"Scotland","Female",3.4,26.9,"Average","Yes",6.3,135
+"P0223",36,"Wales","Male",10.1,20.2,"Good","No",8.2,126
+"P0224",58,"England","Male",4.5,25.3,"Good","No",8.5,147
+"P0225",47,"England","Female",3.9,31.3,"Average","No",8.6,152
+"P0226",21,"Scotland","Female",6.8,27.2,"Poor","No",8.5,130
+"P0227",27,"Scotland","Male",9.7,22.4,"Average","No",7.3,129
+"P0228",21,"Wales","Female",6.1,21.9,"Average","No",8.9,130
+"P0229",34,"Scotland","Male",8.3,20.1,"Good","No",7.2,126
+"P0230",41,"England","Male",5.1,28.8,"Poor","No",6.1,141
+"P0231",23,"England","Male",4,24.4,"Poor","No",6.5,140
+"P0232",24,"England","Female",1.2,25.3,"Average","No",6.1,134
+"P0233",55,"Scotland","Female",2.8,26.5,"Good","No",9.5,133
+"P0234",18,"Wales","Male",5,22.5,"Poor","Yes",8.6,136
+"P0235",69,"England","Male",4.2,29,"Average","No",7.3,167
+"P0236",58,"England","Female",8.7,24.1,"Good","No",7.5,149
+"P0237",72,"Wales","Male",3.2,32.3,"Average","No",8,151
+"P0238",40,"England","Male",2.1,35.1,"Poor","Yes",5.9,143
+"P0239",23,"England","Female",5.5,27.3,"Poor","Yes",7.8,136
+"P0240",78,"Northern Ireland","Female",5.2,19.7,"Good","No",4.8,126
+"P0241",21,"Wales","Male",6,25.1,"Good","No",7.1,127
+"P0242",37,"Scotland","Female",1,33.3,"Poor","No",6.9,147
+"P0243",38,"Scotland","Male",6.8,20.4,"Average","No",6.3,135
+"P0244",59,"England","Male",6,26.8,"Good","No",7.4,153
+"P0245",52,"England","Female",3.4,26.6,"Poor","Yes",9.1,143
+"P0246",67,"Scotland","Male",5.4,23.4,"Good","No",7.2,157
+"P0247",25,"England","Male",4.5,27.2,"Poor","No",8.1,139
+"P0248",51,"Wales","Male",2.9,24.7,"Good","No",7.7,152
+"P0249",46,"Wales","Male",4.4,29.1,"Average","No",7.2,159
+"P0250",74,"England","Male",5.1,27.9,"Good","No",7.4,168
+"P0251",44,"England","Female",7,24,"Average","No",8.3,138
+"P0252",78,"Northern Ireland","Male",4,33.5,"Good","No",6.4,174
+"P0253",68,"Wales","Male",6.6,26.3,"Good","No",6.9,143
+"P0254",28,"Northern Ireland","Female",7.9,20.6,"Good","No",8.5,126
+"P0255",54,"England","Male",5.6,26.9,"Poor","No",8.2,160
+"P0256",26,"Scotland","Male",2.4,25.3,"Average","Yes",5.3,145
+"P0257",31,"Northern Ireland","Female",4.9,30.2,"Average","No",7.8,134
+"P0258",55,"England","Male",0,31.7,"Poor","Yes",6,150
+"P0259",64,"Wales","Female",3.9,26.8,"Average","No",5.7,146
+"P0260",59,"England","Male",4.7,27.9,"Average","No",8.5,144
+"P0261",74,"England","Female",6,25.3,"Good","No",7.2,158
+"P0262",39,"England","Female",0.9,32,"Poor","Yes",4.9,135
+"P0263",74,"England","Female",4,23.5,"Good","No",6.8,143
+"P0264",50,"Scotland","Female",4,28.3,"Average","No",6.2,150
+"P0265",22,"Wales","Male",5.7,26.8,"Poor","No",7.1,141
+"P0266",75,"England","Female",4.7,25.2,"Good","No",7.6,153
+"P0267",36,"Wales","Female",3.9,28.4,"Poor","Yes",6.5,147
+"P0268",21,"Wales","Female",3.1,30.8,"Poor","No",8.1,137
+"P0269",26,"Scotland","Male",6.4,27.6,"Poor","Yes",9.9,150
+"P0270",44,"Northern Ireland","Male",4.1,24.7,"Average","No",6.6,142
+"P0271",34,"Wales","Male",5.3,25.9,"Average","No",6.8,136
+"P0272",69,"Northern Ireland","Female",5.2,25.3,"Good","No",8.4,133
+"P0273",50,"Wales","Female",5.5,29.3,"Average","No",7.8,144
+"P0274",27,"England","Male",2.4,24.3,"Average","No",5.1,136
+"P0275",25,"England","Female",4.2,25.8,"Poor","Yes",8.9,151
+"P0276",76,"Scotland","Male",5.9,33.1,"Average","No",7.5,172
+"P0277",35,"Scotland","Female",6.1,29.3,"Poor","Yes",8,155
+"P0278",41,"Wales","Male",7.4,27.2,"Average","Yes",6.3,150
+"P0279",66,"England","Male",2.8,25.7,"Average","Yes",7.1,162
+"P0280",35,"England","Female",6.2,23.2,"Average","Yes",7.6,130
+"P0281",19,"England","Female",6.6,21.5,"Average","No",9.2,123
+"P0282",34,"England","Female",1.7,28,"Good","No",5.1,131
+"P0283",75,"England","Female",4.6,28.1,"Good","Yes",7.8,149
+"P0284",40,"England","Male",2.7,27.1,"Poor","Yes",6,161
+"P0285",32,"England","Female",9.7,23.6,"Average","Yes",5.6,131
+"P0286",30,"Northern Ireland","Male",5.6,27.4,"Average","No",7.6,145
+"P0287",23,"England","Female",4.2,25.4,"Average","No",7.3,122
+"P0288",61,"England","Male",5.4,24.4,"Good","No",8.2,153
+"P0289",35,"Scotland","Female",6.2,22.4,"Poor","No",6.7,135
+"P0290",65,"Scotland","Male",4.9,26.1,"Average","No",7.9,149
+"P0291",51,"Wales","Male",2.9,34,"Poor","Yes",8.6,159
+"P0292",39,"Northern Ireland","Male",5.9,25.2,"Average","No",6.5,134
+"P0293",22,"Northern Ireland","Female",5,26.4,"Poor","No",7.7,126
+"P0294",79,"England","Male",7.8,29.2,"Good","No",6.5,162
+"P0295",40,"England","Male",2.6,27,"Good","No",6.3,143
+"P0296",52,"Wales","Female",3.4,27.9,"Poor","No",8.3,128
+"P0297",69,"Wales","Female",5.4,27.9,"Poor","No",9,154
+"P0298",26,"Scotland","Male",2,28.8,"Average","No",7.7,139
+"P0299",68,"Scotland","Female",4.4,30.2,"Average","Yes",7.5,155
+"P0300",75,"Wales","Female",8.8,19.8,"Good","No",8.8,138
+"P0301",39,"Wales","Male",6.1,26.7,"Good","No",6.7,143
+"P0302",46,"England","Female",6,21.3,"Good","No",8.1,135
+"P0303",48,"England","Female",7.5,26.9,"Average","No",8,148
+"P0304",68,"Scotland","Male",3.9,30.8,"Average","Yes",6.5,148
+"P0305",58,"England","Male",7,24.4,"Poor","No",8.3,149
+"P0306",76,"Wales","Female",2.3,27.7,"Average","No",8.6,158
+"P0307",76,"Wales","Male",3.1,23.1,"Good","No",7.7,140
+"P0308",46,"Wales","Male",7.6,27.7,"Good","No",6.8,131
+"P0309",45,"Wales","Male",6.2,23.9,"Poor","Yes",6.2,135
+"P0310",40,"Scotland","Female",5.4,23.9,"Average","No",7,126
+"P0311",43,"Wales","Female",5.2,30.5,"Average","No",8.8,138
+"P0312",60,"England","Male",7,27.1,"Average","No",8,142
+"P0313",79,"Wales","Female",1.4,27.1,"Good","No",7.1,143
+"P0314",72,"England","Female",3.7,27.7,"Good","No",6.6,140
+"P0315",78,"Wales","Female",5,24,"Good","No",6.2,136
+"P0316",75,"England","Female",5.7,29.5,"Good","No",6.2,160
+"P0317",37,"England","Female",4.1,26.9,"Poor","No",8.5,137
+"P0318",49,"Wales","Male",6.4,25,"Average","No",7.7,133
+"P0319",49,"England","Male",2.9,24.5,"Average","No",7.8,148
+"P0320",76,"England","Female",6.3,23.2,"Good","No",6.4,149
+"P0321",23,"Scotland","Female",2.8,24.5,"Poor","No",6.1,139
+"P0322",52,"England","Male",4.5,28,"Average","No",8.4,161
+"P0323",42,"England","Male",4.9,26,"Average","Yes",6.7,137
+"P0324",26,"Northern Ireland","Male",8.5,26.6,"Poor","No",7.4,137
+"P0325",20,"England","Male",3.8,24.6,"Poor","No",9,127
+"P0326",34,"England","Male",5.9,26.3,"Poor","No",7.8,148
+"P0327",31,"England","Male",6.7,25,"Average","Yes",7.6,143
+"P0328",71,"Wales","Male",7.1,25.2,"Good","No",7.2,153
+"P0329",34,"Wales","Male",1.5,28.2,"Poor","Yes",7.4,143
+"P0330",55,"Northern Ireland","Male",7.2,24,"Poor","No",8.2,152
+"P0331",27,"Wales","Male",5.4,25.4,"Average","Yes",7.1,137
+"P0332",72,"England","Female",2.9,32.2,"Poor","No",5.9,150
+"P0333",47,"Northern Ireland","Female",11.2,19.2,"Average","Yes",8.5,127
+"P0334",57,"England","Male",3.3,29.7,"Good","No",8.2,151
+"P0335",42,"England","Female",5.7,26.1,"Average","No",7.3,133
+"P0336",47,"England","Female",2.8,30.3,"Poor","Yes",6,141
+"P0337",37,"Wales","Female",3.4,28.6,"Poor","Yes",7.7,148
+"P0338",28,"England","Female",6.1,21.8,"Average","No",7.3,122
+"P0339",59,"England","Female",2.8,29,"Average","No",7.5,139
+"P0340",64,"England","Female",7,24.2,"Good","No",6.8,141
+"P0341",25,"England","Female",4.3,25.9,"Poor","Yes",6.3,139
+"P0342",50,"Northern Ireland","Male",6.6,25.4,"Good","No",8.8,139
+"P0343",21,"Scotland","Male",5.7,25.4,"Poor","Yes",7.6,135
+"P0344",68,"England","Male",4.4,31.5,"Poor","No",8,152
+"P0345",52,"England","Female",5.9,22.7,"Good","No",7.8,137
+"P0346",37,"England","Male",3.9,28.2,"Poor","No",8.4,147
+"P0347",69,"Northern Ireland","Male",3.7,24.9,"Good","No",8.8,147
+"P0348",70,"Wales","Male",4.8,20.8,"Average","Yes",5.9,146
+"P0349",26,"England","Male",2.6,28.9,"Poor","No",5.4,137
+"P0350",68,"Northern Ireland","Female",2.5,35.4,"Poor","No",6.7,143
+"P0351",37,"England","Female",3.7,29.1,"Poor","No",7.8,135
+"P0352",68,"England","Female",4.1,25.3,"Good","No",10.1,136
+"P0353",57,"Northern Ireland","Male",7.1,24.3,"Average","Yes",7.2,161
+"P0354",70,"England","Male",4,24.7,"Average","No",6.4,155
+"P0355",44,"England","Female",9.8,19.9,"Good","Yes",6.4,138
+"P0356",62,"Wales","Female",6.5,27.9,"Good","No",8.2,161
+"P0357",60,"Northern Ireland","Female",2.9,26.7,"Average","No",7.6,152
+"P0358",19,"Scotland","Male",5.5,26.6,"Poor","No",7,140
+"P0359",39,"Wales","Female",3.1,28.1,"Poor","Yes",7.8,147
+"P0360",53,"Scotland","Male",3.2,32.6,"Poor","No",8.3,168
+"P0361",49,"England","Female",4.1,25,"Poor","Yes",7.6,146
+"P0362",58,"England","Female",6.9,21,"Good","No",7.2,130
+"P0363",52,"England","Male",2.2,30.1,"Average","Yes",7.5,169
+"P0364",30,"England","Male",3.9,28,"Average","Yes",7.1,149
+"P0365",78,"England","Female",6.6,28.1,"Good","No",7.4,136
+"P0366",57,"England","Male",2.9,26.9,"Average","No",7.9,154
+"P0367",23,"Scotland","Female",1.1,29.9,"Poor","No",6.1,135
+"P0368",56,"England","Female",3.5,28.5,"Poor","No",8.4,146
+"P0369",76,"England","Female",5.5,30.2,"Good","No",6.9,160
+"P0370",31,"Scotland","Male",6.4,23,"Average","No",8.9,131
+"P0371",40,"England","Male",3.8,19,"Average","No",8,124
+"P0372",37,"England","Male",6.2,23.9,"Poor","No",7.4,143
+"P0373",80,"Wales","Male",6.9,26.9,"Good","No",7.3,143
+"P0374",68,"England","Male",5.3,30.2,"Good","No",6.4,148
+"P0375",27,"England","Male",4.2,26.5,"Poor","Yes",7,134
+"P0376",29,"Scotland","Female",6.1,24.5,"Average","Yes",6.8,127
+"P0377",38,"England","Female",5.6,25.7,"Good","No",7.5,130
+"P0378",62,"Scotland","Female",3.7,28.9,"Poor","No",8.2,157
+"P0379",46,"England","Male",4.1,30.3,"Average","No",8.6,154
+"P0380",20,"England","Male",6.7,25.6,"Average","Yes",6.2,134
+"P0381",20,"Wales","Female",4.9,24.4,"Poor","No",8.5,129
+"P0382",55,"Wales","Male",5.1,26.4,"Poor","Yes",6.8,174
+"P0383",37,"Northern Ireland","Male",5.5,29.2,"Poor","Yes",7.9,138
+"P0384",51,"England","Female",6.7,24,"Average","Yes",7.8,145
+"P0385",80,"England","Female",7.3,23.1,"Good","Yes",6.9,145
+"P0386",74,"England","Female",2.4,24.2,"Average","No",6.8,140
+"P0387",21,"Northern Ireland","Female",4.4,22.4,"Average","No",8.8,125
+"P0388",64,"England","Female",8.4,25.1,"Good","No",7.6,134
+"P0389",36,"Northern Ireland","Male",5.1,26.1,"Average","No",8.3,127
+"P0390",65,"Northern Ireland","Female",5.2,23.2,"Good","No",7.5,132
+"P0391",23,"Northern Ireland","Male",2.4,30.5,"Poor","No",7.8,143
+"P0392",59,"England","Female",5.6,27.5,"Good","No",7.8,149
+"P0393",41,"Northern Ireland","Female",2.5,26.5,"Average","Yes",7,138
+"P0394",72,"England","Male",3.4,23.7,"Good","No",7.2,141
+"P0395",37,"Scotland","Male",5.6,21.3,"Good","No",6.3,126
+"P0396",35,"England","Male",6.6,24.2,"Average","Yes",7.9,139
+"P0397",44,"Northern Ireland","Female",7.5,25.8,"Average","No",7.3,130
+"P0398",29,"Wales","Female",4.5,24,"Average","No",8.4,122
+"P0399",52,"England","Male",3.9,29.7,"Average","No",7.7,146
+"P0400",71,"Scotland","Male",2.3,28.4,"Poor","No",7.1,181
+"P0401",21,"England","Male",5.1,32.4,"Poor","No",6.5,141
+"P0402",32,"Scotland","Female",3.7,27.2,"Poor","No",9.2,131
+"P0403",65,"England","Male",5.3,25.4,"Good","No",6.2,150
+"P0404",22,"England","Male",4.3,27,"Poor","No",7.8,129
+"P0405",73,"England","Female",1.6,29.1,"Average","No",6.5,137
+"P0406",53,"England","Male",5.4,26,"Average","Yes",7.4,160
+"P0407",44,"Northern Ireland","Male",4.3,32.6,"Average","No",7.7,136
+"P0408",36,"Northern Ireland","Male",4.8,24.1,"Good","No",8.1,143
+"P0409",29,"England","Female",3.5,27.5,"Poor","Yes",7.1,140
+"P0410",70,"England","Male",6.9,24.5,"Good","Yes",7.6,156
+"P0411",30,"England","Female",0.3,30.7,"Poor","Yes",5.2,132
+"P0412",70,"England","Male",3.3,24.3,"Good","No",6.5,148
+"P0413",73,"England","Female",2.6,24.9,"Good","No",7.1,138
+"P0414",29,"England","Female",5.7,30,"Poor","Yes",6.8,142
+"P0415",35,"Scotland","Female",2.7,26.8,"Good","Yes",6.6,142
+"P0416",39,"England","Male",5.8,22.1,"Average","No",6.4,141
+"P0417",53,"England","Female",7.7,23.7,"Average","No",8.7,134
+"P0418",36,"Scotland","Male",3.9,28.5,"Average","No",7.5,142
+"P0419",75,"England","Female",7.1,24.3,"Good","No",8,150
+"P0420",68,"England","Male",4.5,27.4,"Average","No",7.7,160
+"P0421",70,"Scotland","Female",0,30.7,"Average","No",7.5,157
+"P0422",21,"Northern Ireland","Male",6.5,27.6,"Poor","Yes",8.4,128
+"P0423",66,"England","Male",3.8,29.8,"Poor","No",6.5,161
+"P0424",43,"Wales","Male",1.3,30.7,"Poor","No",7.8,148
+"P0425",23,"England","Male",2.3,29.8,"Poor","Yes",5.6,148
+"P0426",59,"Northern Ireland","Male",5.7,30.5,"Average","Yes",7.7,177
+"P0427",71,"England","Female",0.7,26.2,"Good","No",9.1,134
+"P0428",31,"Northern Ireland","Female",3.7,30.6,"Poor","No",6,141
+"P0429",23,"Scotland","Female",4.6,27.4,"Poor","Yes",6,133
+"P0430",76,"England","Female",0.5,32.9,"Poor","No",8.2,174
+"P0431",67,"Northern Ireland","Male",5.1,28.5,"Average","No",5.7,162
+"P0432",38,"England","Female",1.2,28.4,"Poor","Yes",8.2,157
+"P0433",20,"Northern Ireland","Female",7.8,30,"Poor","Yes",8.3,137
+"P0434",49,"Scotland","Male",4.5,26.4,"Average","No",6,135
+"P0435",51,"Scotland","Female",5.8,25.6,"Average","No",7,139
+"P0436",51,"Scotland","Female",6.5,25.8,"Good","No",7.2,131
+"P0437",66,"Wales","Male",3,32.1,"Poor","No",6,173
+"P0438",64,"England","Female",5.9,25.5,"Average","No",8.6,156
+"P0439",61,"England","Male",5.1,27.1,"Average","No",6.1,161
+"P0440",70,"England","Female",5,29.1,"Average","No",8.2,156
+"P0441",80,"Northern Ireland","Male",4.3,26.4,"Average","No",6.8,165
+"P0442",71,"England","Male",3,30.2,"Average","No",8.5,154
+"P0443",25,"England","Female",5.2,20.5,"Poor","Yes",7.4,128
+"P0444",55,"Wales","Male",5.6,25.8,"Poor","No",8.3,142
+"P0445",77,"England","Male",5.7,28.4,"Good","No",7.5,151
+"P0446",35,"England","Female",5.1,28.2,"Average","No",7.2,134
+"P0447",44,"England","Female",4.1,30.7,"Poor","No",7.7,150
+"P0448",43,"Northern Ireland","Female",1.9,35.8,"Poor","Yes",6.7,165
+"P0449",48,"Scotland","Male",4,27.6,"Good","No",7.8,152
+"P0450",24,"Northern Ireland","Female",1,29,"Poor","No",8,138
+"P0451",66,"Scotland","Female",4.8,22.7,"Good","No",5.9,139
+"P0452",42,"England","Female",2.2,25.5,"Poor","No",7.4,139
+"P0453",46,"England","Male",7.5,20.1,"Average","No",6.8,137
+"P0454",57,"Wales","Female",5.6,27.8,"Average","Yes",5.2,151
+"P0455",20,"Scotland","Female",6.3,27.6,"Poor","Yes",7.7,139
+"P0456",55,"Scotland","Male",6.2,22.6,"Good","Yes",5.4,151
+"P0457",49,"Northern Ireland","Female",7.4,25.7,"Good","No",6.4,129
+"P0458",35,"England","Male",4.6,29.2,"Poor","Yes",7.5,147
+"P0459",38,"Wales","Female",4.6,22.5,"Average","No",6,141
+"P0460",63,"Scotland","Male",12.6,24.6,"Good","No",7.5,149
+"P0461",72,"Northern Ireland","Female",3.4,28.9,"Average","Yes",5.7,134
+"P0462",30,"Wales","Male",3.5,23.2,"Average","Yes",7.5,138
+"P0463",66,"England","Male",6.1,20.7,"Good","No",6.5,141
+"P0464",42,"Northern Ireland","Female",7.8,20.8,"Average","Yes",5.3,135
+"P0465",23,"Wales","Male",3.8,27.6,"Average","No",7.4,133
+"P0466",29,"Northern Ireland","Female",4.6,25.3,"Good","No",5.4,126
+"P0467",64,"Scotland","Male",3.6,28.6,"Poor","Yes",7.7,154
+"P0468",56,"England","Male",6.2,24.8,"Good","No",6.9,144
+"P0469",20,"Scotland","Male",7.5,27.3,"Poor","No",7.8,137
+"P0470",79,"Wales","Female",2.6,29.1,"Good","No",6.4,153
+"P0471",25,"Wales","Female",4.6,25,"Poor","No",7.7,131
+"P0472",30,"Northern Ireland","Male",3.3,24.4,"Poor","No",7.9,139
+"P0473",28,"Northern Ireland","Female",5.7,25.1,"Average","No",7.4,127
+"P0474",47,"England","Male",0.7,32.8,"Average","No",7.3,141
+"P0475",21,"England","Female",5.2,25.8,"Average","No",8.4,124
+"P0476",64,"England","Female",4.2,27.5,"Good","No",8.5,156
+"P0477",37,"England","Female",5,33.2,"Poor","No",4.9,138
+"P0478",51,"England","Female",3.9,26.1,"Poor","No",8.4,135
+"P0479",79,"Scotland","Female",1.3,29.2,"Good","No",6.9,151
+"P0480",68,"Wales","Female",6,26.5,"Good","No",7.2,146
